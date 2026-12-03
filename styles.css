@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Portfolio Noto Serif SC";
+  src: url("./assets/fonts/noto-serif-sc-education-academic.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
 :root {
   --paper: #f4efe3;
   --paper-deep: #eae1cf;
@@ -2585,6 +2593,16 @@ h3 {
 
 /* Academic records and real portfolio media */
 
+.edu-item__main h3,
+.academic-card h3,
+.academic-card__paper,
+.academic-card__honor-name,
+.academic-list h4,
+.academic-evidence__head h3 {
+  font-family: "Portfolio Noto Serif SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  letter-spacing: normal;
+}
+
 .academic-evidence {
   margin-top: 84px;
   padding-top: 28px;
@@ -2600,10 +2618,8 @@ h3 {
 }
 
 .academic-evidence__head h3 {
-  font-family: var(--zh-serif);
   font-size: clamp(27px, 3vw, 43px);
   font-weight: 600;
-  letter-spacing: -0.04em;
   line-height: 1;
 }
 
