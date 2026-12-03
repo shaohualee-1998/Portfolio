@@ -159,6 +159,10 @@ const mediaDialogStatus = mediaDialog.querySelector(".media-dialog__status");
 const mediaDialogTitle = mediaDialog.querySelector("[data-media-dialog-title]");
 const mediaDialogType = mediaDialog.querySelector("[data-media-dialog-type]");
 const mediaDialogNote = mediaDialog.querySelector("[data-media-dialog-note]");
+const videoBaseURL = window.location.protocol === "file:" ||
+  ["localhost", "127.0.0.1", "[::1]"].includes(window.location.hostname)
+  ? document.baseURI
+  : "https://shaohualee-1998.github.io/Portfolio/";
 let mediaDialogTrigger = null;
 
 function openMediaDialog(item, isVideo, trigger) {
@@ -176,7 +180,7 @@ function openMediaDialog(item, isVideo, trigger) {
   if (isVideo) {
     mediaDialogImage.removeAttribute("src");
     mediaDialogVideo.poster = item.poster ?? "";
-    mediaDialogVideo.src = item.src;
+    mediaDialogVideo.src = new URL(item.src, videoBaseURL).href;
     mediaDialogVideo.load();
     mediaDialog.showModal();
     mediaDialogVideo.play().catch(() => {
