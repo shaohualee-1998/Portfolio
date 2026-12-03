@@ -18,6 +18,15 @@ const headerMenuButton = document.querySelector(".menu-button");
 const siteMenu = document.querySelector(".site-menu");
 const siteHeader = document.querySelector(".site-header");
 
+document.querySelectorAll(".hero-handwriting img").forEach((image) => {
+  const showHandwriting = () => image.parentElement.classList.add("is-loaded");
+  if (image.complete && image.naturalWidth) {
+    showHandwriting();
+  } else {
+    image.addEventListener("load", showHandwriting, { once: true });
+  }
+});
+
 function setMenu(open) {
   const wasOpen = body.classList.contains("menu-open");
   body.classList.toggle("menu-open", open);
@@ -123,19 +132,19 @@ const portfolioData = {
     { src: "./assets/portfolio/certificates/invitation-02.png", title: "第十三届亚洲电影论坛" },
   ],
   "story-videos": [
-    { src: "./assets/portfolio/videos/absolute-moment.mp4", poster: "./assets/portfolio/video-posters/absolute-moment.png", title: "微电影《绝对正确的时刻》", type: "Fiction film" },
-    { src: "./assets/portfolio/videos/ordinary-longing.mp4", poster: "./assets/portfolio/video-posters/ordinary-longing.png", title: "纪录片《庸常热望》", type: "Documentary" },
-    { src: "./assets/portfolio/videos/for-you.mp4", poster: "./assets/portfolio/video-posters/for-you.png", title: "给你", type: "Moving image" },
-    { src: "./assets/portfolio/videos/jinsheng-timetable.mp4", poster: "./assets/portfolio/video-posters/jinsheng-timetable.png", title: "晋昇的时间表", type: "Moving image" },
+    { src: "./assets/portfolio/videos/absolute-moment.mp4", poster: "./assets/portfolio/video-posters/absolute-moment-preview.webp", title: "微电影《绝对正确的时刻》", type: "Fiction film" },
+    { src: "./assets/portfolio/videos/ordinary-longing.mp4", poster: "./assets/portfolio/video-posters/ordinary-longing-preview.webp", title: "纪录片《庸常热望》", type: "Documentary" },
+    { src: "./assets/portfolio/videos/for-you.mp4", poster: "./assets/portfolio/video-posters/for-you-preview.webp", title: "给你", type: "Moving image" },
+    { src: "./assets/portfolio/videos/jinsheng-timetable.mp4", poster: "./assets/portfolio/video-posters/jinsheng-timetable-preview.webp", title: "晋昇的时间表", type: "Moving image" },
   ],
   "criticism-videos": [
-    { src: "./assets/portfolio/videos/black-mirror.mp4", poster: "./assets/portfolio/video-posters/black-mirror.png", title: "资本一步步让人陷入付费套娃陷阱《黑镜》S701.vol2", type: "Film criticism" },
-    { id: "birth-room", src: "./assets/portfolio/videos/birth-room.mp4", poster: "./assets/portfolio/covers/birth-room.jpg", title: "不洁与禁忌，影视剧里的“产房戏”如何扭曲生育", type: "Film criticism" },
-    { src: "./assets/portfolio/videos/adolescence.mp4", poster: "./assets/portfolio/video-posters/adolescence.png", title: "网络厌女文化，把十三岁男孩变成杀人犯《混沌少年时》", type: "Film criticism" },
-    { src: "./assets/portfolio/videos/best-of-year.mp4", poster: "./assets/portfolio/covers/best-of-year.jpg", title: "不用废话，这就是年度最佳呀！", type: "Film criticism" },
-    { id: "american-psycho", src: "./assets/portfolio/videos/american-psycho.mp4", poster: "./assets/portfolio/video-posters/american-psycho.png", title: "他们都患有同一种美国精神病《美国精神病人》&《珀尔》", type: "Film criticism" },
-    { src: "./assets/portfolio/videos/japanese-horror.mp4", poster: "./assets/portfolio/covers/japanese-horror.jpg", title: "日本恐怖片不会放过任何一个躲进被窝的人", type: "Film criticism" },
-    { id: "war-and-beauty", src: "./assets/portfolio/videos/war-and-beauty.mp4", poster: "./assets/portfolio/covers/war-and-beauty.jpg", title: "《金枝欲孽》的女性战场中，这个“失权”的男人却是核心？", type: "Film criticism" },
+    { src: "./assets/portfolio/videos/black-mirror.mp4", poster: "./assets/portfolio/video-posters/black-mirror-preview.webp", title: "资本一步步让人陷入付费套娃陷阱《黑镜》S701.vol2", type: "Film criticism" },
+    { id: "birth-room", src: "./assets/portfolio/videos/birth-room.mp4", poster: "./assets/portfolio/covers/birth-room-preview.webp", title: "不洁与禁忌，影视剧里的“产房戏”如何扭曲生育", type: "Film criticism" },
+    { src: "./assets/portfolio/videos/adolescence.mp4", poster: "./assets/portfolio/video-posters/adolescence-preview.webp", title: "网络厌女文化，把十三岁男孩变成杀人犯《混沌少年时》", type: "Film criticism" },
+    { src: "./assets/portfolio/videos/best-of-year.mp4", poster: "./assets/portfolio/covers/best-of-year-preview.webp", title: "不用废话，这就是年度最佳呀！", type: "Film criticism" },
+    { id: "american-psycho", src: "./assets/portfolio/videos/american-psycho.mp4", poster: "./assets/portfolio/video-posters/american-psycho-preview.webp", title: "他们都患有同一种美国精神病《美国精神病人》&《珀尔》", type: "Film criticism" },
+    { src: "./assets/portfolio/videos/japanese-horror.mp4", poster: "./assets/portfolio/covers/japanese-horror-preview.webp", title: "日本恐怖片不会放过任何一个躲进被窝的人", type: "Film criticism" },
+    { id: "war-and-beauty", src: "./assets/portfolio/videos/war-and-beauty.mp4", poster: "./assets/portfolio/covers/war-and-beauty-preview.webp", title: "《金枝欲孽》的女性战场中，这个“失权”的男人却是核心？", type: "Film criticism" },
   ],
 };
 
@@ -219,10 +228,10 @@ function createPortfolioFigure(item, isVideo = false) {
   openButton.setAttribute("aria-label", isVideo ? `播放视频：${item.title}` : `查看作品大图：${item.title}`);
 
   const image = document.createElement("img");
-  image.src = isVideo ? item.poster : item.src;
   image.alt = isVideo ? `${item.title}视频封面` : item.title;
   image.loading = "lazy";
   image.decoding = "async";
+  image.src = isVideo ? item.poster : item.src;
 
   const action = document.createElement("span");
   action.className = "portfolio-card__action";

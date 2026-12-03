@@ -18,8 +18,7 @@
     <meta property="og:image" content="./assets/art/art-04.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c1c33'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23e9a23b'/%3E%3C/svg%3E" />
-    <link rel="preload" as="image" href="./assets/art/art-04.jpg" fetchpriority="high" />
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles.css?v=mobile-cover" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -201,21 +200,21 @@
                   <dt lang="en">Name</dt>
                   <dd>
                     <h1 class="hero__title" id="hero-title">
-                      <img class="hero-handwriting hero-handwriting--name" src="./assets/art/cover-handwriting.webp" alt="李韶华 Shaohua Lee" />
+                      <span class="hero-handwriting hero-handwriting--name"><span>李韶华 Shaohua Lee</span><img src="./assets/art/cover-ink-name.png" alt="" /></span>
                     </h1>
                   </dd>
                 </div>
                 <div>
                   <dt lang="en">Degree</dt>
-                  <dd><img class="hero-handwriting hero-handwriting--degree" src="./assets/art/cover-handwriting.webp" alt="南京艺术学院硕士研究生" /></dd>
+                  <dd><span class="hero-handwriting hero-handwriting--degree"><span>南京艺术学院硕士研究生</span><img src="./assets/art/cover-ink-degree.png" alt="" /></span></dd>
                 </div>
                 <div>
                   <dt lang="en">Research</dt>
-                  <dd><img class="hero-handwriting hero-handwriting--research" src="./assets/art/cover-handwriting.webp" alt="民国电影史、电影批评" /></dd>
+                  <dd><span class="hero-handwriting hero-handwriting--research"><span>民国电影史、电影批评</span><img src="./assets/art/cover-ink-research.png" alt="" /></span></dd>
                 </div>
                 <div class="hero__details-birth">
                   <dt lang="en">Born in</dt>
-                  <dd><img class="hero-handwriting hero-handwriting--birth" src="./assets/art/cover-handwriting.webp" alt="山东" /></dd>
+                  <dd><span class="hero-handwriting hero-handwriting--birth"><span>山东</span><img src="./assets/art/cover-ink-birth.png" alt="" /></span></dd>
                 </div>
                 <div class="hero__details-telephone">
                   <dt lang="en">Tele</dt>
@@ -233,30 +232,34 @@
               <div class="hero-press-paper" aria-hidden="true"></div>
               <figure class="hero-print hero-print--archive">
                 <div class="hero-print__surface">
-                  <img src="./assets/art/art-01.jpg" alt="中国电影资料馆展板上的胶片图案" decoding="async" />
+                  <img src="./assets/art/cover-archive.webp" loading="lazy" alt="中国电影资料馆展板上的胶片图案" decoding="async" />
                 </div>
               </figure>
               <figure class="hero-print hero-print--objects">
-                <img src="./assets/art/art-10.jpg" alt="陈列在墙上的影像装置" decoding="async" />
+                <img src="./assets/art/cover-objects.webp" loading="lazy" alt="陈列在墙上的影像装置" decoding="async" />
               </figure>
               <figure class="hero-print hero-print--main">
-                <img src="./assets/art/art-04.jpg" alt="投影仪将彩色画面投向拼贴装置" decoding="async" />
+                <img src="./assets/art/cover-projection-480.webp"
+                  srcset="./assets/art/cover-projection-480.webp 480w, ./assets/art/cover-projection-960.webp 960w"
+                  sizes="(max-width: 760px) 45vw, 36vw" width="480" height="718" alt="投影仪将彩色画面投向拼贴装置" decoding="async" />
                 <figcaption>光影装置 <span lang="en">Projection</span></figcaption>
               </figure>
               <figure class="hero-print hero-print--portrait">
                 <div class="hero-print__surface">
-                  <img src="./assets/art/cover-portrait.webp" alt="李韶华的黑白拍立得肖像" width="1200" height="1600" fetchpriority="high" decoding="async" />
+                  <img src="./assets/art/cover-portrait-360.webp"
+                    srcset="./assets/art/cover-portrait-360.webp 360w, ./assets/art/cover-portrait-720.webp 720w"
+                    sizes="(max-width: 760px) 35vw, 29vw" alt="李韶华的黑白拍立得肖像" width="360" height="480" decoding="async" />
                 </div>
               </figure>
-              <img class="hero-ornament hero-ornament--tiny-stars" src="./assets/art/cover-tiny-stars.webp" alt="" width="340" height="238" decoding="async" />
+              <img class="hero-ornament hero-ornament--tiny-stars" src="./assets/art/cover-tiny-stars.webp" alt="" width="340" height="238" loading="lazy" decoding="async" />
             </div>
 
             <img class="hero-ornament hero-ornament--garland" src="./assets/art/cover-star-garland.webp" alt="" width="440" height="439" decoding="async" />
-            <img class="hero-ornament hero-ornament--flower" src="./assets/art/cover-crystal-flower.webp" alt="" width="360" height="346" decoding="async" />
-            <img class="hero-ornament hero-ornament--frame" src="./assets/art/cover-silver-frame.webp" alt="" width="396" height="540" decoding="async" />
-            <img class="hero-ornament hero-ornament--pin" src="./assets/art/cover-safety-pin.webp" alt="" width="215" height="270" decoding="async" />
-            <img class="hero-ornament hero-ornament--cameo" src="./assets/art/cover-cameo.webp" alt="" width="282" height="340" decoding="async" />
-            <img class="hero-ornament hero-ornament--pearls" src="./assets/art/cover-pearls.webp" alt="" width="327" height="340" decoding="async" />
+            <img class="hero-ornament hero-ornament--flower" src="./assets/art/cover-crystal-flower.webp" alt="" width="360" height="346" loading="lazy" decoding="async" />
+            <img class="hero-ornament hero-ornament--frame" src="./assets/art/cover-silver-frame.webp" alt="" width="396" height="540" loading="lazy" decoding="async" />
+            <img class="hero-ornament hero-ornament--pin" src="./assets/art/cover-safety-pin.webp" alt="" width="215" height="270" loading="lazy" decoding="async" />
+            <img class="hero-ornament hero-ornament--cameo" src="./assets/art/cover-cameo.webp" alt="" width="282" height="340" loading="lazy" decoding="async" />
+            <img class="hero-ornament hero-ornament--pearls" src="./assets/art/cover-pearls.webp" alt="" width="327" height="340" loading="lazy" decoding="async" />
           </div>
         </section>
 
@@ -264,18 +267,18 @@
           <div class="paper-spread__grid">
             <div class="paper-spread__slot paper-spread__slot--film">
               <figure class="paper-spread__sheet paper-spread__sheet--film" data-paper-sheet="film">
-                <img src="./assets/art/spread-contact-sheet.webp" alt="多排电影画面组成的胶片接触印样" width="653" height="1150" decoding="async" />
+                <img src="./assets/art/spread-contact-sheet.webp" alt="多排电影画面组成的胶片接触印样" width="653" height="1150" loading="lazy" decoding="async" />
                 <figcaption>胶片影格 <span lang="en">Film frames</span></figcaption>
               </figure>
             </div>
             <div class="paper-spread__slot paper-spread__slot--pink">
               <figure class="paper-spread__sheet paper-spread__sheet--pink" data-paper-sheet="pink">
-                <img src="./assets/art/spread-pink-paper.webp" alt="浅粉花纹纸上的绿色叶片和花朵" width="647" height="1150" decoding="async" />
+                <img src="./assets/art/spread-pink-paper.webp" alt="浅粉花纹纸上的绿色叶片和花朵" width="647" height="1150" loading="lazy" decoding="async" />
               </figure>
             </div>
             <div class="paper-spread__slot paper-spread__slot--blue">
               <figure class="paper-spread__sheet paper-spread__sheet--blue" data-paper-sheet="blue">
-                <img src="./assets/art/spread-blue-paper.webp" alt="蓝色纸纹的参考版面" width="801" height="1058" decoding="async" />
+                <img src="./assets/art/spread-blue-paper.webp" alt="蓝色纸纹的参考版面" width="801" height="1058" loading="lazy" decoding="async" />
                 <a class="paper-spread__download" href="./assets/portfolio/pdfs/shaohua-lee-resume.pdf" download="李韶华的个人简历.pdf" aria-label="下载李韶华的个人简历（PDF）"></a>
               </figure>
             </div>
@@ -299,7 +302,7 @@
           <div class="education__portrait" role="img" aria-label="李韶华的海边照片与一张影像装置照片">
             <div class="education__figure">
               <div class="education-slides" data-education-slides>
-                <img class="is-active" src="./assets/art/about-seaside.jpg" width="768" height="1024" alt="" loading="lazy" decoding="async" />
+                <img class="is-active" src="./assets/art/about-seaside.webp" width="768" height="1024" alt="" loading="lazy" decoding="async" />
                 <img src="./assets/art/about-installation.jpg" width="236" height="354" alt="" loading="lazy" decoding="async" />
               </div>
               <div class="education-slide-dots" data-education-dots></div>
@@ -718,6 +721,6 @@
       </div>
     </dialog>
 
-    <script src="./script.js"></script>
+    <script src="./script.js?v=mobile-cover"></script>
   </body>
 </html>

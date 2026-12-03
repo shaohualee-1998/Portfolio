@@ -4821,36 +4821,43 @@ html {
 }
 
 .hero-handwriting {
-  display: block;
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: clamp(25px, 4vw, 49px);
+  font-size: clamp(16px, 1.6vw, 22px);
+  font-weight: 400;
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+}
+
+.hero-handwriting img {
+  display: none;
   width: min(100%, var(--ink-width));
-  aspect-ratio: var(--ink-ratio);
-  object-fit: contain;
-  mix-blend-mode: multiply;
-  filter: grayscale(1) contrast(1.2);
+  height: auto;
+}
+
+.hero-handwriting.is-loaded img {
+  display: block;
+}
+
+.hero-handwriting.is-loaded span {
+  position: absolute;
+  width: 100%;
+  opacity: 0;
 }
 
 .hero-handwriting--name {
   --ink-width: clamp(168px, 22vw, 310px);
-  --ink-ratio: 5.4;
-  object-view-box: inset(41% 31.7% 52.1% 20.9%);
 }
 
-.hero-handwriting--degree {
-  --ink-width: clamp(165px, 23vw, 315px);
-  --ink-ratio: 5.5;
-  object-view-box: inset(49.3% 26% 43.4% 21.6%);
-}
-
+.hero-handwriting--degree,
 .hero-handwriting--research {
   --ink-width: clamp(165px, 23vw, 315px);
-  --ink-ratio: 5;
-  object-view-box: inset(58.2% 25.2% 33.9% 22.5%);
 }
 
 .hero-handwriting--birth {
   --ink-width: clamp(37px, 4.6vw, 63px);
-  --ink-ratio: 1.8;
-  object-view-box: inset(69.5% 65.7% 25.6% 23.2%);
 }
 
 .hero__scroll-note {
@@ -4927,7 +4934,6 @@ html {
 }
 
 .hero-print--archive img {
-  object-view-box: inset(0 59% 16% 0);
   object-position: center 38%;
 }
 
